@@ -1,0 +1,32 @@
+{
+  "name": "biyaheko",
+  "private": true,
+  "version": "0.1.0",
+  "description": "BiyaheKo commute helper: monorepo (mobile app, API, shared packages, city data)",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "data"
+  ],
+  "scripts": {
+    "build:packages": "npm run build -w @biyaheko/fare-engine && npm run build -w @biyaheko/router-lite && npm run build -w @biyaheko/shared-types",
+    "test": "npm run test -w @biyaheko/fare-engine && npm run test -w @biyaheko/router-lite && npm run test -w @biyaheko/shared-types && npm run test -w @biyaheko/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "api": "npm run build:packages && npm run start:dev -w @biyaheko/api",
+    "mobile": "npm run start -w @biyaheko/mobile",
+    "validate:data": "npm run validate -w @biyaheko/data"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.3",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-dom": "19.3.0"
+  }
+}

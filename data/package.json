@@ -1,0 +1,15 @@
+{
+  "name": "@biyaheko/data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "City packs: routes, stops, landmarks, fare rules and tricycle matrices (with ordinance references)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "import:osm": "tsx scripts/import-osm.ts"
+  },
+  "dependencies": {
+    "@biyaheko/router-lite": "0.1.0"
+  }
+}

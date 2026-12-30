@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "cityId": "davao",
+    "cityName": "Davao City",
+    "version": 1,
+    "generatedAt": "2026-12-20T00:00:00Z",
+    "sample": true,
+    "notice": "SAMPLE DATA for development. Stop positions are approximate, route paths are illustrative, and fares are placeholders. Field-verify every route and replace fares with the current LTFRB circulars and the Davao City tricycle ordinance before release."
+  },
+  "fareRules": [
+    {
+      "id": "ltfrb-puj-traditional",
+      "mode": "jeep",
+      "baseFare": 1300,
+      "baseKm": 4,
+      "perKm": 180,
+      "discountPct": 20,
+      "rounding": "nearest_25c",
+      "legalBasis": "LTFRB traditional PUJ fare (₱13 first 4 km, ₱1.80/km) – VERIFY current MC",
+      "effectiveFrom": "2023-10-08",
+      "sample": true
+    },
+    {
+      "id": "ltfrb-puj-modern",
+      "mode": "modern_jeep",
+      "baseFare": 1500,
+      "baseKm": 4,
+      "perKm": 220,
+      "discountPct": 20,
+      "rounding": "nearest_25c",
+      "legalBasis": "LTFRB modern PUJ fare (₱15 first 4 km, ₱2.20/km) – VERIFY current MC",
+      "effectiveFrom": "2023-10-08",
+      "sample": true
+    },
+    {
+      "id": "ltfrb-pub-city-ordinary",
+      "mode": "bus",
+      "baseFare": 1300,
+      "baseKm": 5,
+      "perKm": 225,
+      "discountPct": 20,
+      "rounding": "nearest_25c",
+      "legalBasis": "LTFRB city ordinary bus fare (₱13 first 5 km, ₱2.25/km) – VERIFY current MC",
+      "effectiveFrom": "2023-10-08",
+      "sample": true
+    },
+    {
+      "id": "ltfrb-pub-city-aircon",
+      "mode": "bus_aircon",
+      "baseFare": 1500,
+      "baseKm": 5,
+      "perKm": 265,
+      "discountPct": 20,
+      "rounding": "nearest_25c",
+      "legalBasis": "LTFRB city air-con bus fare (₱15 first 5 km, ₱2.65/km) – VERIFY current MC",
+      "effectiveFrom": "2023-10-08",
+      "sample": true
+    }
+  ],
+  "stops": [
+    { "id": "toril-market", "name": "Toril Public Market", "lat": 7.0183, "lng": 125.4977, "landmark": "Toril Public Market", "landmarkRelation": "front", "isTerminal": true },
+    { "id": "crossing-bayabas", "name": "Crossing Bayabas", "lat": 7.0300, "lng": 125.5220, "landmark": "Crossing Bayabas waiting shed", "landmarkRelation": "near" },
+    { "id": "ulas", "name": "Ulas Crossing", "lat": 7.0420, "lng": 125.5560, "landmark": "Ulas flyover", "landmarkRelation": "near" },
+    { "id": "bangkal", "name": "Bangkal", "lat": 7.0555, "lng": 125.5770, "landmark": "Bangkal Barangay Hall", "landmarkRelation": "front" },
+    { "id": "ecoland-terminal", "name": "Ecoland Terminal (DCOTT)", "lat": 7.0493, "lng": 125.5885, "landmark": "Davao City Overland Transport Terminal", "landmarkRelation": "front", "isTerminal": true },
+    { "id": "sm-ecoland", "name": "SM City Davao (Ecoland)", "lat": 7.0510, "lng": 125.5868, "landmark": "SM City Davao main entrance", "landmarkRelation": "front" },
+    { "id": "matina-crossing", "name": "Matina Crossing", "lat": 7.0570, "lng": 125.5880, "landmark": "7-Eleven Matina Crossing", "landmarkRelation": "front" },
+    { "id": "um-matina", "name": "UM Matina", "lat": 7.0615, "lng": 125.5945, "landmark": "University of Mindanao Matina gate", "landmarkRelation": "across" },
+    { "id": "mts", "name": "Matina Town Square", "lat": 7.0640, "lng": 125.5975, "landmark": "Matina Town Square (MTS)", "landmarkRelation": "front" },
+    { "id": "bankerohan", "name": "Bankerohan", "lat": 7.0688, "lng": 125.6035, "landmark": "Jollibee Bankerohan", "landmarkRelation": "across", "isTerminal": true },
+    { "id": "city-hall", "name": "City Hall / San Pedro St.", "lat": 7.0645, "lng": 125.6082, "landmark": "San Pedro Cathedral", "landmarkRelation": "front" },
+    { "id": "roxas-ateneo", "name": "Roxas Gate (Ateneo)", "lat": 7.0717, "lng": 125.6122, "landmark": "Ateneo de Davao Roxas gate", "landmarkRelation": "front" },
+    { "id": "magsaysay", "name": "Magsaysay Park", "lat": 7.0710, "lng": 125.6190, "landmark": "Magsaysay Park", "landmarkRelation": "front" },
+    { "id": "victoria", "name": "Victoria Plaza", "lat": 7.0820, "lng": 125.6137, "landmark": "Victoria Plaza mall", "landmarkRelation": "front" },
+    { "id": "gaisano-mall", "name": "Gaisano Mall (Bajada)", "lat": 7.0855, "lng": 125.6129, "landmark": "Gaisano Mall of Davao", "landmarkRelation": "front" },
+    { "id": "abreeza", "name": "Abreeza", "lat": 7.0912, "lng": 125.6113, "landmark": "Abreeza Mall", "landmarkRelation": "front" },
+    { "id": "spmc", "name": "SPMC (Bajada)", "lat": 7.0985, "lng": 125.6195, "landmark": "Southern Philippines Medical Center", "landmarkRelation": "front" },
+    { "id": "buhangin", "name": "Buhangin", "lat": 7.1115, "lng": 125.6170, "landmark": "Buhangin Crossing waiting shed", "landmarkRelation": "near", "isTerminal": true },
+    { "id": "agdao", "name": "Agdao Market", "lat": 7.0835, "lng": 125.6225, "landmark": "Agdao Public Market", "landmarkRelation": "front" },
+    { "id": "lanang", "name": "SM Lanang", "lat": 7.0990, "lng": 125.6310, "landmark": "SM Lanang Premier", "landmarkRelation": "front" },
+    { "id": "damosa", "name": "Damosa", "lat": 7.1030, "lng": 125.6345, "landmark": "Damosa Gateway", "landmarkRelation": "front" },
+    { "id": "sasa", "name": "Sasa", "lat": 7.1235, "lng": 125.6590, "landmark": "Sasa Wharf gate", "landmarkRelation": "near", "isTerminal": true },
+    { "id": "panacan", "name": "Panacan", "lat": 7.1460, "lng": 125.6625, "landmark": "Panacan Barangay Hall", "landmarkRelation": "front", "isTerminal": true },
+    { "id": "maa", "name": "Ma-a Crossing", "lat": 7.0960, "lng": 125.5885, "landmark": "Ma-a Crossing waiting shed", "landmarkRelation": "near" },
+    { "id": "catalunan-grande", "name": "Catalunan Grande", "lat": 7.0790, "lng": 125.5480, "landmark": "Catalunan Grande crossing", "landmarkRelation": "near" },
+    { "id": "mintal", "name": "Mintal", "lat": 7.0890, "lng": 125.5040, "landmark": "Mintal Public Market", "landmarkRelation": "front", "isTerminal": true }
+  ],
+  "routes": [
+    {
+      "id": "toril-bankerohan", "code": "J01", "signboard": "Toril – Bankerohan", "mode": "jeep",
+      "stopIds": ["toril-market", "crossing-bayabas", "ulas", "bangkal", "matina-crossing", "um-matina", "mts", "bankerohan"],
+      "bidirectional": true, "headwayPeakMin": 5, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "matina-roxas", "code": "J02", "signboard": "Matina – Roxas", "mode": "jeep",
+      "stopIds": ["matina-crossing", "um-matina", "mts", "bankerohan", "city-hall", "roxas-ateneo"],
+      "bidirectional": true, "headwayPeakMin": 6, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "ecoland-sanpedro", "code": "J03", "signboard": "Ecoland – San Pedro", "mode": "jeep",
+      "stopIds": ["ecoland-terminal", "sm-ecoland", "matina-crossing", "mts", "bankerohan", "city-hall"],
+      "bidirectional": true, "headwayPeakMin": 8, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "mintal-bankerohan", "code": "J04", "signboard": "Mintal – Bankerohan", "mode": "jeep",
+      "stopIds": ["mintal", "catalunan-grande", "maa", "bankerohan"],
+      "bidirectional": true, "headwayPeakMin": 8, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "buhangin-roxas", "code": "J05", "signboard": "Buhangin – Roxas", "mode": "jeep",
+      "stopIds": ["buhangin", "spmc", "abreeza", "gaisano-mall", "victoria", "roxas-ateneo"],
+      "bidirectional": true, "headwayPeakMin": 7, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "sasa-bankerohan", "code": "J06", "signboard": "Sasa – Bankerohan", "mode": "jeep",
+      "stopIds": ["sasa", "damosa", "lanang", "agdao", "magsaysay", "roxas-ateneo", "city-hall", "bankerohan"],
+      "bidirectional": true, "headwayPeakMin": 6, "fareRuleId": "ltfrb-puj-traditional", "verifiedAt": null
+    },
+    {
+      "id": "bajada-bankerohan-mpuj", "code": "M01", "signboard": "Bajada – Bankerohan", "mode": "modern_jeep",
+      "stopIds": ["bankerohan", "city-hall", "roxas-ateneo", "victoria", "gaisano-mall", "abreeza", "spmc"],
+      "bidirectional": true, "headwayPeakMin": 10, "fareRuleId": "ltfrb-puj-modern", "verifiedAt": null
+    },
+    {
+      "id": "toril-panacan-bus", "code": "B01", "signboard": "Toril – Panacan", "mode": "bus_aircon",
+      "stopIds": ["toril-market", "ulas", "ecoland-terminal", "mts", "bankerohan", "roxas-ateneo", "victoria", "abreeza", "lanang", "sasa", "panacan"],
+      "bidirectional": true, "headwayPeakMin": 15, "fareRuleId": "ltfrb-pub-city-aircon", "verifiedAt": null
+    }
+  ],
+  "landmarks": [
+    { "id": "lm-sm-lanang", "name": "SM Lanang Premier", "category": "Mall", "lat": 7.0992, "lng": 125.6311, "aliases": ["SM Lanang"] },
+    { "id": "lm-sm-ecoland", "name": "SM City Davao", "category": "Mall", "lat": 7.0505, "lng": 125.5870, "aliases": ["SM Ecoland", "SM Davao"] },
+    { "id": "lm-abreeza", "name": "Abreeza Mall", "category": "Mall", "lat": 7.0915, "lng": 125.6110, "aliases": ["Ayala Abreeza"] },
+    { "id": "lm-gaisano-mall", "name": "Gaisano Mall of Davao", "category": "Mall", "lat": 7.0853, "lng": 125.6131, "aliases": ["Gaisano Bajada", "GMall Bajada"] },
+    { "id": "lm-victoria", "name": "Victoria Plaza", "category": "Mall", "lat": 7.0822, "lng": 125.6140, "aliases": ["VP Mall"] },
+    { "id": "lm-mts", "name": "Matina Town Square", "category": "Commercial", "lat": 7.0642, "lng": 125.5978, "aliases": ["MTS"] },
+    { "id": "lm-addu", "name": "Ateneo de Davao University", "category": "School", "lat": 7.0722, "lng": 125.6130, "aliases": ["ADDU", "Ateneo"] },
+    { "id": "lm-um-matina", "name": "University of Mindanao Matina", "category": "School", "lat": 7.0612, "lng": 125.5950, "aliases": ["UM Matina"] },
+    { "id": "lm-um-bolton", "name": "University of Mindanao Bolton", "category": "School", "lat": 7.0668, "lng": 125.6072, "aliases": ["UM Main", "UM Bolton"] },
+    { "id": "lm-city-hall", "name": "Davao City Hall", "category": "Government", "lat": 7.0644, "lng": 125.6077, "aliases": ["City Hall"] },
+    { "id": "lm-san-pedro", "name": "San Pedro Cathedral", "category": "Church", "lat": 7.0649, "lng": 125.6088 },
+    { "id": "lm-peoples-park", "name": "People's Park", "category": "Park", "lat": 7.0723, "lng": 125.6085 },
+    { "id": "lm-bankerohan-market", "name": "Bankerohan Public Market", "category": "Market", "lat": 7.0684, "lng": 125.6030, "aliases": ["Bankerohan"] },
+    { "id": "lm-agdao-market", "name": "Agdao Public Market", "category": "Market", "lat": 7.0838, "lng": 125.6228, "aliases": ["Agdao"] },
+    { "id": "lm-toril-market", "name": "Toril Public Market", "category": "Market", "lat": 7.0185, "lng": 125.4980, "aliases": ["Toril"] },
+    { "id": "lm-mintal-market", "name": "Mintal Public Market", "category": "Market", "lat": 7.0893, "lng": 125.5043, "aliases": ["Mintal"] },
+    { "id": "lm-spmc", "name": "Southern Philippines Medical Center", "category": "Hospital", "lat": 7.0983, "lng": 125.6198, "aliases": ["SPMC", "DRMC"] },
+    { "id": "lm-davao-doctors", "name": "Davao Doctors Hospital", "category": "Hospital", "lat": 7.0702, "lng": 125.6043, "aliases": ["DDH"] },
+    { "id": "lm-dcott", "name": "Davao City Overland Transport Terminal", "category": "Terminal", "lat": 7.0490, "lng": 125.5888, "aliases": ["DCOTT", "Ecoland Terminal"] },
+    { "id": "lm-magsaysay", "name": "Magsaysay Park", "category": "Park", "lat": 7.0713, "lng": 125.6193 },
+    { "id": "lm-roxas-night-market", "name": "Roxas Night Market", "category": "Market", "lat": 7.0712, "lng": 125.6115 },
+    { "id": "lm-sasa-wharf", "name": "Sasa Wharf", "category": "Port", "lat": 7.1240, "lng": 125.6600, "aliases": ["Sasa Port"] },
+    { "id": "lm-damosa", "name": "Damosa Gateway", "category": "Commercial", "lat": 7.1032, "lng": 125.6348 },
+    { "id": "lm-airport", "name": "Francisco Bangoy International Airport", "category": "Airport", "lat": 7.1255, "lng": 125.6458, "aliases": ["Davao Airport", "Airport"] },
+    { "id": "lm-buhangin", "name": "Buhangin Crossing", "category": "Area", "lat": 7.1117, "lng": 125.6172, "aliases": ["Buhangin"] },
+    { "id": "lm-bangkal", "name": "Bangkal", "category": "Area", "lat": 7.0558, "lng": 125.5768 },
+    { "id": "lm-ulas", "name": "Ulas", "category": "Area", "lat": 7.0423, "lng": 125.5563 },
+    { "id": "lm-catalunan", "name": "Catalunan Grande", "category": "Area", "lat": 7.0792, "lng": 125.5482 },
+    { "id": "lm-maa", "name": "Ma-a", "category": "Area", "lat": 7.0962, "lng": 125.5888 },
+    { "id": "lm-panacan", "name": "Panacan", "category": "Area", "lat": 7.1462, "lng": 125.6627 }
+  ],
+  "tricycle": {
+    "lguId": "lgu-davao-city",
+    "lguName": "Davao City",
+    "ordinanceNo": "SAMPLE matrix – replace with the actual City Ordinance No.",
+    "effectiveFrom": "2025-01-01",
+    "discountPct": 20,
+    "rounding": "nearest_25c",
+    "minimumFare": 1500,
+    "sample": true,
+    "zones": [
+      { "id": "z-toril", "name": "Toril Poblacion", "lat": 7.0183, "lng": 125.4977, "radiusM": 1500 },
+      { "id": "z-bayabas", "name": "Bayabas", "lat": 7.0300, "lng": 125.5220, "radiusM": 1200 },
+      { "id": "z-ulas", "name": "Ulas", "lat": 7.0420, "lng": 125.5560, "radiusM": 1200 },
+      { "id": "z-bangkal", "name": "Bangkal", "lat": 7.0555, "lng": 125.5770, "radiusM": 1000 },
+      { "id": "z-matina", "name": "Matina", "lat": 7.0600, "lng": 125.5930, "radiusM": 1000 },
+      { "id": "z-maa", "name": "Ma-a", "lat": 7.0950, "lng": 125.5885, "radiusM": 1500 },
+      { "id": "z-catalunan", "name": "Catalunan Grande", "lat": 7.0790, "lng": 125.5480, "radiusM": 1500 },
+      { "id": "z-mintal", "name": "Mintal", "lat": 7.0890, "lng": 125.5040, "radiusM": 1500 },
+      { "id": "z-buhangin", "name": "Buhangin", "lat": 7.1115, "lng": 125.6170, "radiusM": 1500 },
+      { "id": "z-lanang", "name": "Lanang", "lat": 7.1010, "lng": 125.6330, "radiusM": 1200 },
+      { "id": "z-sasa", "name": "Sasa", "lat": 7.1235, "lng": 125.6590, "radiusM": 1500 },
+      { "id": "z-airport", "name": "Airport area", "lat": 7.1250, "lng": 125.6450, "radiusM": 1000 },
+      { "id": "z-panacan", "name": "Panacan", "lat": 7.1460, "lng": 125.6625, "radiusM": 1200 }
+    ],
+    "fares": [
+      { "fromZone": "z-toril", "toZone": "z-bayabas", "regularFare": 2500, "specialTripFare": 5000 },
+      { "fromZone": "z-bayabas", "toZone": "z-ulas", "regularFare": 2500, "specialTripFare": 5000 },
+      { "fromZone": "z-ulas", "toZone": "z-bangkal", "regularFare": 2000, "specialTripFare": 4000 },
+      { "fromZone": "z-bangkal", "toZone": "z-matina", "regularFare": 2000, "specialTripFare": 4000 },
+      { "fromZone": "z-ulas", "toZone": "z-catalunan", "regularFare": 3000, "specialTripFare": 6000 },
+      { "fromZone": "z-catalunan", "toZone": "z-mintal", "regularFare": 3000, "specialTripFare": 6000 },
+      { "fromZone": "z-maa", "toZone": "z-matina", "regularFare": 3000, "specialTripFare": 6000 },
+      { "fromZone": "z-maa", "toZone": "z-catalunan", "regularFare": 3500, "specialTripFare": 7000 },
+      { "fromZone": "z-buhangin", "toZone": "z-lanang", "regularFare": 2500, "specialTripFare": 5000 },
+      { "fromZone": "z-buhangin", "toZone": "z-airport", "regularFare": 3000, "specialTripFare": 6000 },
+      { "fromZone": "z-lanang", "toZone": "z-sasa", "regularFare": 3000, "specialTripFare": 6000 },
+      { "fromZone": "z-lanang", "toZone": "z-airport", "regularFare": 2500, "specialTripFare": 5000 },
+      { "fromZone": "z-sasa", "toZone": "z-airport", "regularFare": 2000, "specialTripFare": 4000 },
+      { "fromZone": "z-sasa", "toZone": "z-panacan", "regularFare": 2500, "specialTripFare": 5000 },
+      { "fromZone": "z-airport", "toZone": "z-panacan", "regularFare": 3000, "specialTripFare": 6000 }
+    ]
+  }
+}

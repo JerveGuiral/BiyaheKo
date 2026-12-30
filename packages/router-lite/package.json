@@ -1,0 +1,17 @@
+{
+  "name": "@biyaheko/router-lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small offline multimodal router over a BiyaheKo city pack (used on-device and by the API fallback)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@biyaheko/fare-engine": "0.1.0"
+  }
+}

@@ -1,0 +1,40 @@
+[
+  { "id": "davao", "name": "Davao City", "region": "Davao Region", "province": "Davao del Sur", "lat": 7.0731, "lng": 125.6128, "radiusKm": 22 },
+  { "id": "tagum", "name": "Tagum", "region": "Davao Region", "province": "Davao del Norte", "lat": 7.4478, "lng": 125.8078, "radiusKm": 8 },
+  { "id": "panabo", "name": "Panabo", "region": "Davao Region", "province": "Davao del Norte", "lat": 7.3081, "lng": 125.6842, "radiusKm": 7 },
+  { "id": "samal", "name": "Island Garden City of Samal", "region": "Davao Region", "province": "Davao del Norte", "lat": 7.0617, "lng": 125.7097, "radiusKm": 8 },
+  { "id": "digos", "name": "Digos", "region": "Davao Region", "province": "Davao del Sur", "lat": 6.7497, "lng": 125.3572, "radiusKm": 7 },
+  { "id": "mati", "name": "Mati", "region": "Davao Region", "province": "Davao Oriental", "lat": 6.9551, "lng": 126.2166, "radiusKm": 8 },
+
+  { "id": "cagayan-de-oro", "name": "Cagayan de Oro", "region": "Northern Mindanao", "province": "Misamis Oriental", "lat": 8.4542, "lng": 124.6319, "radiusKm": 15 },
+  { "id": "iligan", "name": "Iligan", "region": "Northern Mindanao", "province": "Lanao del Norte", "lat": 8.228, "lng": 124.2452, "radiusKm": 10 },
+  { "id": "malaybalay", "name": "Malaybalay", "region": "Northern Mindanao", "province": "Bukidnon", "lat": 8.1575, "lng": 125.1278, "radiusKm": 8 },
+  { "id": "valencia", "name": "Valencia", "region": "Northern Mindanao", "province": "Bukidnon", "lat": 7.9064, "lng": 125.0942, "radiusKm": 8 },
+  { "id": "gingoog", "name": "Gingoog", "region": "Northern Mindanao", "province": "Misamis Oriental", "lat": 8.8233, "lng": 125.1019, "radiusKm": 7 },
+  { "id": "el-salvador", "name": "El Salvador", "region": "Northern Mindanao", "province": "Misamis Oriental", "lat": 8.5631, "lng": 124.5219, "radiusKm": 6 },
+  { "id": "ozamiz", "name": "Ozamiz", "region": "Northern Mindanao", "province": "Misamis Occidental", "lat": 8.1481, "lng": 123.8411, "radiusKm": 7 },
+  { "id": "oroquieta", "name": "Oroquieta", "region": "Northern Mindanao", "province": "Misamis Occidental", "lat": 8.4859, "lng": 123.8048, "radiusKm": 6 },
+  { "id": "tangub", "name": "Tangub", "region": "Northern Mindanao", "province": "Misamis Occidental", "lat": 8.0636, "lng": 123.7503, "radiusKm": 6 },
+
+  { "id": "general-santos", "name": "General Santos", "region": "SOCCSKSARGEN", "province": "South Cotabato", "lat": 6.1164, "lng": 125.1716, "radiusKm": 14 },
+  { "id": "koronadal", "name": "Koronadal", "region": "SOCCSKSARGEN", "province": "South Cotabato", "lat": 6.5031, "lng": 124.8469, "radiusKm": 8 },
+  { "id": "kidapawan", "name": "Kidapawan", "region": "SOCCSKSARGEN", "province": "Cotabato", "lat": 7.0083, "lng": 125.0894, "radiusKm": 8 },
+  { "id": "tacurong", "name": "Tacurong", "region": "SOCCSKSARGEN", "province": "Sultan Kudarat", "lat": 6.6925, "lng": 124.6764, "radiusKm": 6 },
+
+  { "id": "zamboanga", "name": "Zamboanga City", "region": "Zamboanga Peninsula", "province": "Zamboanga del Sur", "lat": 6.9214, "lng": 122.079, "radiusKm": 16 },
+  { "id": "dipolog", "name": "Dipolog", "region": "Zamboanga Peninsula", "province": "Zamboanga del Norte", "lat": 8.5872, "lng": 123.3408, "radiusKm": 7 },
+  { "id": "dapitan", "name": "Dapitan", "region": "Zamboanga Peninsula", "province": "Zamboanga del Norte", "lat": 8.6549, "lng": 123.4243, "radiusKm": 6 },
+  { "id": "pagadian", "name": "Pagadian", "region": "Zamboanga Peninsula", "province": "Zamboanga del Sur", "lat": 7.8257, "lng": 123.437, "radiusKm": 8 },
+  { "id": "isabela-basilan", "name": "Isabela City", "region": "Zamboanga Peninsula", "province": "Basilan", "lat": 6.7041, "lng": 121.9711, "radiusKm": 6 },
+
+  { "id": "butuan", "name": "Butuan", "region": "Caraga", "province": "Agusan del Norte", "lat": 8.9475, "lng": 125.5406, "radiusKm": 12 },
+  { "id": "cabadbaran", "name": "Cabadbaran", "region": "Caraga", "province": "Agusan del Norte", "lat": 9.1236, "lng": 125.5347, "radiusKm": 6 },
+  { "id": "bayugan", "name": "Bayugan", "region": "Caraga", "province": "Agusan del Sur", "lat": 8.7136, "lng": 125.7472, "radiusKm": 6 },
+  { "id": "surigao", "name": "Surigao City", "region": "Caraga", "province": "Surigao del Norte", "lat": 9.7843, "lng": 125.4888, "radiusKm": 8 },
+  { "id": "tandag", "name": "Tandag", "region": "Caraga", "province": "Surigao del Sur", "lat": 9.0783, "lng": 126.1986, "radiusKm": 6 },
+  { "id": "bislig", "name": "Bislig", "region": "Caraga", "province": "Surigao del Sur", "lat": 8.1867, "lng": 126.3548, "radiusKm": 8 },
+
+  { "id": "cotabato", "name": "Cotabato City", "region": "BARMM", "province": "Maguindanao del Norte", "lat": 7.2236, "lng": 124.2464, "radiusKm": 8 },
+  { "id": "marawi", "name": "Marawi", "region": "BARMM", "province": "Lanao del Sur", "lat": 7.9986, "lng": 124.2928, "radiusKm": 7 },
+  { "id": "lamitan", "name": "Lamitan", "region": "BARMM", "province": "Basilan", "lat": 6.65, "lng": 122.1333, "radiusKm": 6 }
+]

@@ -1,0 +1,37 @@
+{
+  "davao": {
+    "lguId": "lgu-davao-city",
+    "lguName": "Davao City",
+    "ordinanceNo": "MTH Board Resolution No. 01-2020",
+    "effectiveFrom": "2020",
+    "discountPct": 20,
+    "rounding": "nearest_25c",
+    "minimumFare": 1000,
+    "distanceRule": {
+      "baseFare": 1000,
+      "baseKm": 4,
+      "perKm": 100,
+      "discountedBaseFare": 800,
+      "discountedPerKm": 80
+    },
+    "evidence": "official",
+    "sourceUrl": "https://davaocity.gov.ph/transportation-planning-traffic-management/cttmo-issues-fare-matrix-for-tricycles/",
+    "checkedAt": "2026-12-28"
+  },
+  "general-santos": {
+    "ordinanceNo": "City Ordinance No. 8, s. 2023",
+    "effectiveFrom": "2023",
+    "discountPct": 20,
+    "rounding": "nearest_25c",
+    "minimumFare": 1500,
+    "distanceRule": {
+      "baseFare": 1500,
+      "baseKm": 4,
+      "perKm": 100
+    },
+    "evidence": "reported",
+    "sourceUrl": "https://mindanews.com/top-stories/2025/08/gensans-tricycle-fare-advisory-sparks-mixed-reactions-from-commuters-drivers/",
+    "checkedAt": "2026-12-28",
+    "sample": true
+  }
+}

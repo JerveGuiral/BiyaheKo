@@ -1,0 +1,17 @@
+{
+  "name": "@biyaheko/shared-types",
+  "version": "0.1.0",
+  "private": true,
+  "description": "zod schemas and shared domain rules (report state machine) for the app and the API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
